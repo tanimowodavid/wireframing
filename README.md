@@ -26,7 +26,9 @@ Wireframing is a crucial step in the design process, serving as a blueprint or s
 
 ---
 
-## The type of wireframe in this [example](https://www.figma.com/design/E2BRqdPcKkrnX6hLGPto8Z/Project-Airbnb?node-id=1-2&p=f&t=AB3zIxPwfPvVHWcS-0) is a high-fidelity wireframe because its very detailes and includes more specific layout and design elements.
+## The type of wireframe in this [example](https://www.figma.com/design/E2BRqdPcKkrnX6hLGPto8Z/Project-Airbnb?node-id=1-2&p=f&t=AB3zIxPwfPvVHWcS-0) is a high-fidelity wireframe because it includes more specific layout and design elements.
+
+---
 
 ## Wireframing Tools
 
